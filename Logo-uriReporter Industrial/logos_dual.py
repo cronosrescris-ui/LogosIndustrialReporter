@@ -280,7 +280,7 @@ class LogosDualV1Industrial:
         """
         test_data = [
             b"TEST",
-            b"△○□",
+            "△○□".encode("utf-8"),
             os.urandom(1000),
             b"CRISTIAN_POPESCU"
         ]
